@@ -82,7 +82,7 @@ This is the niche I'm building toward — **data reliability, powered by ML**:
 ## ✍️ Writing
 
 I publish on Medium (*In Plain English*, *Towards AI*) in a Guru–Shishya dialogue format — most recently a deep-dive on **Apache Arrow** and columnar storage.
-👉 [Read my posts](https://medium.com/@YOUR-HANDLE)
+👉 [Read my posts]([https://medium.com/@YOUR-HANDLE](https://medium.com/@akhileswarchinna))
 
 ---
 
