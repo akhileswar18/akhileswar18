@@ -40,6 +40,12 @@ but detect when it starts lying.
 
 ---
 
+## ✍️ Writing
+
+I publish on Medium (*In Plain English*, *Towards AI*) in a Guru–Shishya dialogue format — most recently a deep-dive on **Apache Arrow** and columnar storage.
+👉 [Read my posts](https://medium.com/@akhileswarchinna)
+---
+
 ## 📌 Featured projects
 
 | Project | What it is |
@@ -78,11 +84,6 @@ This is the niche I'm building toward — **data reliability, powered by ML**:
 - **Passive sensing** — WiFi CSI as a behavioural data source (ESP32-S3) for elder-care style monitoring
 - **Observability + ML** — teaching pipelines to flag their own bad days
 - **Explaining hard things simply** — usually by turning them into a conversation between two characters
-
-## ✍️ Writing
-
-I publish on Medium (*In Plain English*, *Towards AI*) in a Guru–Shishya dialogue format — most recently a deep-dive on **Apache Arrow** and columnar storage.
-👉 [Read my posts]([https://medium.com/@YOUR-HANDLE](https://medium.com/@akhileswarchinna))
 
 ---
 
