@@ -14,7 +14,7 @@ but detect when it starts lying.
 - ⚙️ Shipping: Medallion lakehouses, Delta pipelines, data quality & observability frameworks
 - 🌱 Learning: production MLOps — MLflow, drift detection, anomaly detection on pipeline metrics
 - ✍️ Writing: technical deep-dives on Medium, told as a teacher–student dialogue
-- 📫 [LinkedIn](https://linkedin.com/in/YOUR-HANDLE) · [Medium](https://medium.com/@YOUR-HANDLE) · akhileswarchinna@gmail.com
+- 📫 [LinkedIn](https://linkedin.com/in/YOUR-HANDLE) · [Medium](https://medium.com/@akhileswarchinna) · akhileswarchinna@gmail.com
 - 🎓 MS in Management Information Systems 
 ---
 
